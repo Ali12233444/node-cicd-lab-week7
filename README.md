@@ -23,3 +23,7 @@ Build the production package into the `dist/` directory:
 ```powershell
 npm run build
 ```
+
+## CI/CD Pipeline
+
+The GitHub Actions workflow runs automated tests on Node.js 20 and 22 with npm dependency caching enabled.
